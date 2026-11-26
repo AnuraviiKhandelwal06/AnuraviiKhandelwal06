@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**AnuraviiKhandelwal06/AnuraviiKhandelwal06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Anuravi Khandelwal! 👋
 
-Here are some ideas to get you started:
+### Aspiring Data Scientist | Python Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a B.Tech student specializing in Data Science,
+interested in Machine Learning, Data Analytics,
+and Backend Development.
+
+## 👩‍💻 About Me
+
+- 🎓 B.Tech Student (Data Science)
+- 💡 Interested in Data Science and Machine Learning
+- 🐍 Working with Python and SQL
+- 🌱 Strengthening my DSA and ML foundations
+- 🚀 Building practical projects and exploring new technologies
+
+## 🛠️ Technical Skills
+
+- **Languages:** Python, SQL
+- **Databases:** PostgreSQL
+- **Backend:** FastAPI, REST APIs
+- **Tools:** Git, GitHub
+- **Concepts:** DSA, OOP, DBMS
+
+## 🚀 Featured Projects
+
+Coming soon!
+
+## 🎥 Projects on YouTube
+
+I also share walkthroughs explaining the projects I build.
+
+- Zevrith
+- ChronoTunnel
+
+[Visit my YouTube Channel](https://www.youtube.com/@AnuraviKhandelwal-gp2fu)
+
+## 📫 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/anuravi-khandelwal-7b4a7336b/)
+- [YouTube](https://www.youtube.com/@AnuraviKhandelwal-gp2fu)
