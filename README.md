@@ -23,8 +23,11 @@ and Backend Development.
 </p>
 
 **Programming:** Python, SQL
+
 **Databases:** PostgreSQL
+
 **Backend:** FastAPI, REST APIs
+
 **Core Concepts:** DSA, OOP, DBMS
 
 
