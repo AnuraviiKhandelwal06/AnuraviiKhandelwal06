@@ -15,13 +15,18 @@ and Backend Development.
 - 🌱 Strengthening my DSA and ML foundations
 - 🚀 Building practical projects and exploring new technologies
 
-## 🛠️ Technical Skills
 
-- **Languages:** Python, SQL
-- **Databases:** PostgreSQL
-- **Backend:** FastAPI, REST APIs
-- **Tools:** Git, GitHub
-- **Concepts:** DSA, OOP, DBMS
+## 🛠️ Tech Stack & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,postgres,fastapi,git,github" />
+</p>
+
+**Programming:** Python, SQL
+**Databases:** PostgreSQL
+**Backend:** FastAPI, REST APIs
+**Core Concepts:** DSA, OOP, DBMS
+
 
 ## 🚀 Featured Projects
 
